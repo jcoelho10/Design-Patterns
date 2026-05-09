@@ -1,0 +1,11 @@
+package josenildo.designpatterns;
+
+public class SecurityManager {
+
+	private SecurityManager() {		
+	}
+	
+	public void Login() {
+		
+	}
+}

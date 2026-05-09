@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;softblue.desigpatterns&apos; to &apos;josenildo.desigpatterns&apos;&#x0D;&#x0A;- Original project: &apos;Creational Patterns - Adapter&apos;&#x0D;&#x0A;- Original element: &apos;Creational Patterns - Adapter/src/softblue.desigpatterns&apos;&#x0D;&#x0A;- Renamed element: &apos;Creational Patterns - Adapter/src/josenildo.desigpatterns&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;softblue.desigpatterns&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;softblue.desigpatterns" name="josenildo.desigpatterns" qualified="false" references="true" stamp="1667945226889" textual="false" version="1.0"/>
+</session>

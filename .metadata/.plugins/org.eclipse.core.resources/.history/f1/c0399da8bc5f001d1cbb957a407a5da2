@@ -1,0 +1,5 @@
+package josenildo.designpatterns;
+
+public class SecurityManager {
+
+}

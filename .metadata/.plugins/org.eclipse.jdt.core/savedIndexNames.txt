@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+C:\Projetos\Desing Patterns\.metadata\.plugins\org.eclipse.jdt.core
+3071553729.index
+3980184804.index
+2418559713.index
+540245300.index
+727086463.index
+1865797976.index

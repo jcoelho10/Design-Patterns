@@ -1,0 +1,21 @@
+package josenildo.designpatterns;
+
+public class SecurityManager2 {
+
+	private static SecurityManager2 instance;
+	
+	private SecurityManager2() {		
+	}
+	
+	public static SecurityManager2 getInstance() {
+		if (instance == null) {
+			instance = new SecurityManager2();
+		}
+		
+		return instance;
+	}
+	
+	public void Login() {
+		
+	}
+}
